@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>AnderUninstaller.Core</RootNamespace>
+    <AssemblyName>AnderUninstaller.Core</AssemblyName>
+  </PropertyGroup>
+</Project>
