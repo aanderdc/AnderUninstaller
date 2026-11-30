@@ -1,0 +1,37 @@
+<UserControl x:Class="AnderUninstaller.App.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:AnderUninstaller.App.Localization">
+  <ScrollViewer VerticalScrollBarVisibility="Auto">
+    <StackPanel MaxWidth="680" HorizontalAlignment="Left">
+      <TextBlock Text="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Nav_Settings]}"
+                 FontSize="22"
+                 FontWeight="Bold"
+                 Margin="0,0,0,16" />
+
+      <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,0,12">
+        <StackPanel>
+          <TextBlock Text="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Settings_Theme]}" FontWeight="SemiBold" Margin="0,0,0,6" />
+          <CheckBox IsChecked="{Binding IsDarkTheme}" Content="Dark Mode (Ctrl+T)" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,0,0,14" />
+
+          <TextBlock Text="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Settings_Language]}" FontWeight="SemiBold" Margin="0,0,0,6" />
+          <ComboBox Width="160" HorizontalAlignment="Left" ItemsSource="{Binding AvailableLanguages}" SelectedItem="{Binding SelectedLanguage}" Margin="0,0,0,14" />
+
+          <TextBlock Text="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Settings_DefaultScanMode]}" FontWeight="SemiBold" Margin="0,0,0,6" />
+          <ComboBox Width="160" HorizontalAlignment="Left" ItemsSource="{Binding ScanModes}" SelectedItem="{Binding DefaultScanMode}" />
+        </StackPanel>
+      </Border>
+
+      <Border Style="{StaticResource CardBorderStyle}">
+        <StackPanel>
+          <TextBlock Text="Diagnostics &amp; Backups" FontWeight="SemiBold" Margin="0,0,0,10" />
+          <WrapPanel>
+            <Button Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,10,6" Command="{Binding OpenLogsFolderCommand}" Content="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Settings_OpenLogs]}" />
+            <Button Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,10,6" Command="{Binding OpenBackupsFolderCommand}" Content="{Binding Source={x:Static loc:LocalizationService.Instance}, Path=[Settings_OpenBackups]}" />
+            <Button Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,0,6" Command="{Binding RequestElevationCommand}" Content="Restart as Administrator (UAC)" />
+          </WrapPanel>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>
