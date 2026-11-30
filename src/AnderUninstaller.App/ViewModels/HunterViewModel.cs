@@ -1,3 +1,4 @@
+using System.IO;
 using AnderUninstaller.App.Services;
 using AnderUninstaller.Core.Abstractions;
 using AnderUninstaller.Core.Cleaners;
