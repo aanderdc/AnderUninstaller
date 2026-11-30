@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>AnderUninstaller</value></data>
+  <data name="Nav_Uninstaller" xml:space="preserve"><value>Desinstalador</value></data>
+  <data name="Nav_Tools" xml:space="preserve"><value>Herramientas</value></data>
+  <data name="Nav_Restore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Ajustes</value></data>
+  <data name="Nav_HunterMode" xml:space="preserve"><value>Modo Cazador</value></data>
+  <data name="DryRun_Label" xml:space="preserve"><value>Modo Simulación (Dry-Run)</value></data>
+  <data name="DryRun_Banner" xml:space="preserve"><value>MODO SIMULACIÓN ACTIVO: No se eliminará ni modificará ningún archivo, clave de registro, servicio ni tarea.</value></data>
+  <data name="Uac_Admin" xml:space="preserve"><value>Administrador</value></data>
+  <data name="Uac_Standard" xml:space="preserve"><value>Usuario estándar (Elevar)</value></data>
+  <data name="Search_Placeholder" xml:space="preserve"><value>Buscar programas instalados (Ctrl+F)...</value></data>
+  <data name="Action_Refresh" xml:space="preserve"><value>Actualizar</value></data>
+  <data name="Action_Uninstall" xml:space="preserve"><value>Desinstalar</value></data>
+  <data name="Action_ForcedUninstall" xml:space="preserve"><value>Desinstalación forzada</value></data>
+  <data name="Action_Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Action_Scan" xml:space="preserve"><value>Escanear</value></data>
+  <data name="Action_CleanSelected" xml:space="preserve"><value>Limpiar seleccionados</value></data>
+  <data name="Action_DeleteSelectedLeftovers" xml:space="preserve"><value>Eliminar restos marcados</value></data>
+  <data name="Action_Restore" xml:space="preserve"><value>Restaurar copia</value></data>
+  <data name="ScanMode_Safe" xml:space="preserve"><value>Seguro</value></data>
+  <data name="ScanMode_Moderate" xml:space="preserve"><value>Moderado</value></data>
+  <data name="ScanMode_Advanced" xml:space="preserve"><value>Avanzado</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>Programa</value></data>
+  <data name="Col_Version" xml:space="preserve"><value>Versión</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>Editor</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>Tamaño</value></data>
+  <data name="Col_InstallDate" xml:space="preserve"><value>Fecha de instalación</value></data>
+  <data name="Col_Source" xml:space="preserve"><value>Origen</value></data>
+  <data name="Col_Confidence" xml:space="preserve"><value>Confianza</value></data>
+  <data name="Col_Path" xml:space="preserve"><value>Ruta</value></data>
+  <data name="Col_Reason" xml:space="preserve"><value>Motivo</value></data>
+  <data name="Hunter_Title" xml:space="preserve"><value>Modo Cazador</value></data>
+  <data name="Hunter_Hint" xml:space="preserve"><value>Arrastra la mira sobre una ventana o suelta un acceso directo</value></data>
+  <data name="Hunter_StopProcess" xml:space="preserve"><value>Detener proceso</value></data>
+  <data name="Hunter_DisableAutorun" xml:space="preserve"><value>Quitar del inicio</value></data>
+  <data name="Hunter_OpenFolder" xml:space="preserve"><value>Abrir carpeta</value></data>
+  <data name="Tool_Autorun" xml:space="preserve"><value>Inicio automático</value></data>
+  <data name="Tool_Junk" xml:space="preserve"><value>Archivos basura</value></data>
+  <data name="Tool_Browsers" xml:space="preserve"><value>Navegadores</value></data>
+  <data name="Tool_Office" xml:space="preserve"><value>Microsoft Office</value></data>
+  <data name="Tool_Windows" xml:space="preserve"><value>Limpiador Windows</value></data>
+  <data name="Tool_Traces" xml:space="preserve"><value>Rastros de uso</value></data>
+  <data name="Tool_Shredder" xml:space="preserve"><value>Borrado irrecuperable</value></data>
+  <data name="Tool_QuickTools" xml:space="preserve"><value>Herramientas Windows</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Tema visual</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Idioma de la interfaz</value></data>
+  <data name="Settings_DefaultScanMode" xml:space="preserve"><value>Modo de escaneo por defecto</value></data>
+  <data name="Settings_OpenLogs" xml:space="preserve"><value>Abrir carpeta de registros</value></data>
+  <data name="Settings_OpenBackups" xml:space="preserve"><value>Abrir carpeta de copias</value></data>
+  <data name="Confirm_DestructiveTitle" xml:space="preserve"><value>Confirmar operación</value></data>
+  <data name="Confirm_UninstallBody" xml:space="preserve"><value>¿Deseas desinstalar '{0}'? Primero se creará un punto de restauración y una copia del registro.</value></data>
+  <data name="Confirm_DeleteLeftoversBody" xml:space="preserve"><value>¿Eliminar {0} restos marcados? Se guardará automáticamente una copia restaurable antes de borrar.</value></data>
+  <data name="Confirm_BrowserCleanBody" xml:space="preserve"><value>Limpiar historial, cookies o caché puede cerrar tus sesiones activas. ¿Continuar con {0} elementos?</value></data>
+  <data name="Confirm_ShredBody" xml:space="preserve"><value>ATENCIÓN: El borrado irrecuperable ({0} pasadas) destruye permanentemente {1} elemento(s) SIN posibilidad de recuperación. ¿Continuar?</value></data>
+  <data name="Confirm_RestoreBody" xml:space="preserve"><value>¿Restaurar archivos y claves de registro desde la copia '{0}'?</value></data>
+</root>
