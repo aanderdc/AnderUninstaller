@@ -11,6 +11,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{3D2FD6C4
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnderUninstaller.Tests", "tests\AnderUninstaller.Tests\AnderUninstaller.Tests.csproj", "{C32AD4E7-D1CD-4251-A4B8-FBB6ECB2B2A8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnderUninstaller.Infrastructure", "src\AnderUninstaller.Infrastructure\AnderUninstaller.Infrastructure.csproj", "{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -28,9 +30,14 @@ Global
 		{C32AD4E7-D1CD-4251-A4B8-FBB6ECB2B2A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C32AD4E7-D1CD-4251-A4B8-FBB6ECB2B2A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C32AD4E7-D1CD-4251-A4B8-FBB6ECB2B2A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{B78FAE78-BE92-4747-BAE5-AA5DC1ABE157} = {739D18B4-D887-4713-9C51-BC376B02D534}
 		{C32AD4E7-D1CD-4251-A4B8-FBB6ECB2B2A8} = {3D2FD6C4-01EA-4D39-9A4C-65465834938E}
+		{4C95CCF0-DD32-4F71-8577-2DDA6B170D9E} = {739D18B4-D887-4713-9C51-BC376B02D534}
 	EndGlobalSection
 EndGlobal
