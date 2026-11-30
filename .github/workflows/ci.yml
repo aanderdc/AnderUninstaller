@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore AnderUninstaller.sln
+
+      - name: Build solution (TreatWarningsAsErrors)
+        run: dotnet build AnderUninstaller.sln --configuration Release --no-restore
+
+      - name: Run tests with code coverage
+        run: >
+          dotnet test AnderUninstaller.sln
+          --configuration Release
+          --no-build
+          --collect:"XPlat Code Coverage"
+          --results-directory ./TestResults
+
+      - name: Verify Core line coverage >= 70%
+        shell: pwsh
+        run: |
+          $covFile = Get-ChildItem -Path ./TestResults -Filter "coverage.cobertura.xml" -Recurse | Select-Object -First 1
+          if (-not $covFile) { throw "Coverage report not found." }
+          [xml]$xml = Get-Content $covFile.FullName
+          $corePkg = $xml.coverage.packages.package | Where-Object { $_.name -eq "AnderUninstaller.Core" }
+          if (-not $corePkg) { throw "AnderUninstaller.Core package not found in coverage report." }
+          $rate = [double]$corePkg.'line-rate' * 100
+          Write-Host ("AnderUninstaller.Core line coverage: {0:N2}%" -f $rate)
+          if ($rate -lt 70.0) {
+            throw ("Coverage {0:N2}% is below the required 70% threshold." -f $rate)
+          }
+
+      - name: Upload coverage artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-coverage
+          path: TestResults/**/coverage.cobertura.xml
